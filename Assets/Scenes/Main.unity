@@ -732,9 +732,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameState
   money: 0
   carried: 0
-  capacity: 1000
-  cleanRate: 20
-  cleanRadius: 1
+  capacity: 100
+  cleanRate: 5
+  cleanRadius: 0.5
   moveSpeed: 5
   pricePerUnit: 1
   totalEarned: 0
