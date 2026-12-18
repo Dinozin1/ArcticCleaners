@@ -21,7 +21,7 @@ def income(rate, radius, cap, speed, price=1.0, dist=AVG_DIST):
     return cap / (clean_t + travel_t) * 60 * price
 
 def state0():
-    return dict(rate=1.0, radius=1.5, cap=20.0, speed=5.0)
+    return dict(rate=5.0, radius=0.5, cap=100.0, speed=5.0)
 
 def gain(item, s, price=1.0, dist=AVG_DIST):
     kind, _, _, amt, _ = ITEMS[item]

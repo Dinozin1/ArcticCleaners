@@ -13,7 +13,7 @@ Grupo: Tiago Lopes, [Nome 2], [Nome 3]
 1. Clonar ou extrair o projeto (sem as pastas `Library`, `Temp`, `Obj`, `Logs`).
 2. Abrir a pasta no Unity Hub com a versão acima e deixar importar.
 3. Abrir a cena `Assets/Scenes/Main.unity` e carregar em **Play**.
-4. Alternativa sem Unity: executar o build em `Build/ArcticCleaners.exe` [COMPLETAR link/ZIP do build].
+4. Alternativa sem Unity: executar o build em `Build/Arctic Cleaners.exe`.
 
 ## Controlos
 | Ação | Tecla |
@@ -24,10 +24,10 @@ Grupo: Tiago Lopes, [Nome 2], [Nome 3]
 | Abrir/fechar loja | **B** |
 
 ## Regras do jogo
-- Estado inicial: 0 €, mochila 0/20, taxa de limpeza 1/s, raio 1,5 m, velocidade 5 m/s, preço 1 €/unidade, neve 1,7 unidades/m².
+- Estado inicial: 0 €, mochila 0/100, taxa de limpeza 5/s, raio 0,5 m, velocidade 5 m/s, preço 1 €/unidade, neve 1,7 unidades/m² (valores definidos no objeto `GameState` da cena `Main`, que sobrepõem os valores por omissão do script).
 - Cada compra é uma decisão: **Pá melhor**, **Pá larga**, **Mochila maior**, **Botas** (parâmetros em `Assets/Data/*.asset`).
 - Restrições: só se compra com dinheiro suficiente; há nível máximo por melhoria; a mochila é finita.
-- A loja mostra, para cada item, custo, ganho previsto (€/min) e retorno (min = custo/ganho). A ★ marca a **melhor compra** (menor retorno).
+- A loja mostra, para cada item, custo, ganho previsto (€/min) e retorno (min = custo/ganho). O texto “melhor retorno” marca a **melhor compra** (menor retorno).
 - Cada compra é registada em `decisoes.csv` (pasta `Application.persistentDataPath`; no Windows: `%USERPROFILE%\AppData\LocalLow\Los Pigeons\Arctic Cleaners\`).
 
 ## Repor o estado inicial
@@ -35,9 +35,9 @@ Parar e voltar a carregar em Play (o `SnowField` repõe o terreno). Apagar `deci
 
 ## Percurso de demonstração (≈ 5–10 min)
 1. Limpar neve até encher a mochila e vender na estação.
-2. Abrir a loja (B) e confirmar que a ★ está em **Mochila maior** (retorno 0,59 min no estado inicial).
+2. Abrir a loja (B) e confirmar que “melhor retorno” está em **Mochila maior** (retorno 1,4 min no estado inicial; Pá melhor 3,8, Pá larga 2,1, Botas 3,5).
 3. Comprar Mochila maior ×3, depois Pá melhor e Botas, observando como mudam ganhos e retornos.
-4. Comparar cenários: com o jogo em Play, mudar `ShopManager.avgDistance` (60 → 30) e ver os retornos recalculados.
+4. Comparar cenários: com o jogo em Play, mudar `ShopManager.avgDistance` (60 → 30) e ver os retornos recalculados: a melhor compra passa a ser a **Pá larga** (0,9 min).
 5. Abrir `decisoes.csv` e conferir o histórico.
 
 O jogo **não tem aleatoriedade**: repetir a mesma sequência a partir do estado inicial dá os mesmos resultados (não há *seed*).
