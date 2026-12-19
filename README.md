@@ -2,7 +2,7 @@
 
 Jogo 3D em primeira pessoa (Unity) em que limpas uma cidade soterrada em neve, vendes a neve a uma estação de esqui e decides como gastar o dinheiro. Projeto final de **Sistemas Informáticos de Suporte à Decisão** (CTeSP Desenvolvimento de Videojogos e Aplicações Multimédia, 2026/27) — **Modalidade B: jogo digital de decisão**.
 
-Grupo: Tiago Lopes, [Nome 2], [Nome 3]
+Grupo: Tiago Lopes, Rafael Sobral, Rodrigo Dias
 
 ## Requisitos
 - Unity **6000.6.9f1** (URP 17.6.0, Input System 1.20.1, TextMeshPro/uGUI 2.6.0)
@@ -63,8 +63,8 @@ python Tests/modelo_referencia.py
 - `docs/` — relatório e dossiê (PDF)
 
 ## Recursos e créditos
-- Texturas de neve (Poly Haven, CC0) [COMPLETAR confirmar fonte/licença]
-- Restantes assets: [COMPLETAR]
+- Texturas de neve (Poly Haven, CC0) 
+- Restantes assets: Sketchfab
 - Apoio de IA: ver registo no dossiê.
 
 ## Licença
